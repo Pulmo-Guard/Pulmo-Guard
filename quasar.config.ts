@@ -13,8 +13,10 @@ export default defineConfig(() => {
         node: 'node20',
       },
       typescript: { strict: true, vueShim: true },
-      // Chemins relatifs : le build fonctionne sur GitHub Pages comme sur n'importe quel hébergeur
-      publicPath: process.env.PUBLIC_PATH ?? './',
+      // GitHub Pages sert le site sous /Pulmo-Guard/ (nom du dépôt, sensible à la casse)
+      publicPath:
+        process.env.PUBLIC_PATH ??
+        (process.env.NODE_ENV === 'production' ? '/Pulmo-Guard/' : '/'),
       vueRouterMode: 'hash',
       vitePlugins: [
         [
