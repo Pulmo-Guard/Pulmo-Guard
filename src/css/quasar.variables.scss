@@ -1,0 +1,35 @@
+// Charte Pulmo-Guard — https://coolors.co/0b2545-134074-3a9679-8da9c4-eef4ed
+$navy: #0b2545;
+$blue: #134074;
+$green: #3a9679;
+$sky: #8da9c4;
+$mint: #eef4ed;
+
+$led-green: #34be8c;
+$led-orange: #f0962a;
+$led-red: #d63447;
+
+$primary: $blue;
+$secondary: $green;
+$accent: $sky;
+$dark: $navy;
+$dark-page: $navy;
+$positive: $green;
+$negative: $led-red;
+$info: $sky;
+$warning: $led-orange;
+
+$typography-font-family:
+  'Lato',
+  -apple-system,
+  'Segoe UI',
+  Roboto,
+  sans-serif;
+$heading-font-family:
+  'Outfit',
+  -apple-system,
+  'Segoe UI',
+  Roboto,
+  sans-serif;
+$generic-border-radius: 12px;
+$button-border-radius: 999px;
