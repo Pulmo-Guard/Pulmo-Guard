@@ -1,0 +1,1 @@
+import{ct as e}from"./index-5rXrZ59O.js";var t={mounted(e,t){e.classList.add(`reveal`),t.value&&e.style.setProperty(`--delay`,`${t.value}s`);let n=new IntersectionObserver(([t])=>{t?.isIntersecting&&(e.classList.add(`is-visible`),n.disconnect())},{threshold:.15});n.observe(e)}},n=e(({app:e})=>{e.directive(`reveal`,t)});export{n as default};
